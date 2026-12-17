@@ -1,6 +1,6 @@
 services:
   app:
-    image: ВАШ_ЛОГИН_DOCKERHUB/ИМЯ_РЕПОЗИТОРИЯ
+    image: krokodi/last
     build:
       context: .
       dockerfile: Dockerfile.production
